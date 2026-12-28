@@ -1,0 +1,72 @@
+name: Links (Scheduled -> Issue)
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 11 * * 1" # Mondays 11:00 UTC
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Install lychee
+        run: |
+          cargo install lychee --locked || {
+            LYCHEE_VERSION="0.18.1"
+            curl -sSL "https://github.com/lycheeverse/lychee/releases/download/lychee-v${LYCHEE_VERSION}/lychee-x86_64-unknown-linux-gnu.tar.gz" | tar -xz -C /usr/local/bin
+          }
+
+      - name: Run lychee and write report
+        id: lychee
+        continue-on-error: true
+        run: |
+          lychee --config lychee.toml --verbose --no-progress --format markdown "**/*.md" > lychee-report.md 2>&1
+          EXIT_CODE=$?
+          echo "exit_code=${EXIT_CODE}" >> "$GITHUB_OUTPUT"
+          ls -la lychee-report.md
+          exit ${EXIT_CODE}
+
+      - name: Create or update issue if broken links found
+        if: steps.lychee.outcome == 'failure'
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const fs = require('fs');
+
+            const title = 'Broken links detected';
+            const reportPath = 'lychee-report.md';
+            const raw = fs.existsSync(reportPath) ? fs.readFileSync(reportPath, 'utf8').trim() : '';
+            const report = raw.length > 0 ? raw : '(No report file found or report was empty)';
+
+            const { data: issues } = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'open',
+              per_page: 100
+            });
+
+            const existing = issues.find(i => i.title === title);
+
+            const body = `This is an automated report from a scheduled link check.\n\n${report}`;
+
+            if (existing) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: existing.number,
+                body
+              });
+            } else {
+              await github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title,
+                body
+              });
+            }
