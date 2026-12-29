@@ -1,32 +1,30 @@
-# Awesome Solo Traveler [![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/brandonhimpfen/awesome-travel)
+# Awesome Solo Traveler
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/brandonhimpfen/awesome-travel) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Solo Travel Guides & Blogs](#solo-travel-guides-blogs)
+- [Communities & Forums](#communities-forums)
+- [Solo Travel Safety](#solo-travel-safety)
+- [Accommodation Platforms](#accommodation-platforms)
+- [Trip Planning Tools](#trip-planning-tools)
+- [Language & Communication](#language-communication)
+- [Travel Insurance](#travel-insurance)
+- [Solo Travel for Women](#solo-travel-for-women)
+- [Budget & Backpacking](#budget-backpacking)
+- [Volunteering & Work Exchange](#volunteering-work-exchange)
+- [Remote Work & Digital Nomads](#remote-work-digital-nomads)
+- [Solo Travel Inspiration](#solo-travel-inspiration)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of awesome resources, tools, blogs, communities, and platforms for solo travelers.
 
 Solo travel offers freedom, self-discovery, and the chance to explore the world on your own terms. Whether you're just starting out or a seasoned solo traveler, this list highlights essential resources to help you travel smarter, safer, and more confidently—anywhere in the world.
-
-## Contents
-
-- [Solo Travel Guides & Blogs](#solo-travel-guides--blogs)
-- [Communities & Forums](#communities--forums)
-- [Solo Travel Safety](#solo-travel-safety)
-- [Accommodation Platforms](#accommodation-platforms)
-- [Trip Planning Tools](#trip-planning-tools)
-- [Language & Communication](#language--communication)
-- [Travel Insurance](#travel-insurance)
-- [Solo Travel for Women](#solo-travel-for-women)
-- [Budget & Backpacking](#budget--backpacking)
-- [Volunteering & Work Exchange](#volunteering--work-exchange)
-- [Remote Work & Digital Nomads](#remote-work--digital-nomads)
-- [Solo Travel Inspiration](#solo-travel-inspiration)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Solo Travel Guides & Blogs
 
@@ -112,11 +110,11 @@ Solo travel offers freedom, self-discovery, and the chance to explore the world 
 - [Awesome Digital Nomads](https://github.com/brandonhimpfen/awesome-digital-nomads)
 - [Awesome Travel Hacking](https://github.com/brandonhimpfen/awesome-travel-hacking)
 - [Awesome Language Learning](https://github.com/brandonhimpfen/awesome-language-learning)
-  
+
 ## Contribute
 
 Contributions are welcome!
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
