@@ -32,6 +32,7 @@ Solo travel offers freedom, self-discovery, and the chance to explore the world 
 - [Adventurous Kate](https://www.adventurouskate.com/) – Solo female travel blog with honest tips and stories.
 - [The Blonde Abroad](https://www.theblondeabroad.com/) – Solo female travel guides and photography.
 - [Nomadic Matt – Solo Travel](https://www.nomadicmatt.com/travel-blogs/category/solo-travel/) – Budget solo travel tips from an experienced globetrotter.
+- [Solo Traveler Knowledge Base](https://knowledge.solotraveler.org/) – Structured guides, FAQs, and reference articles for solo travelers.
 
 ## Communities & Forums
 
@@ -39,6 +40,7 @@ Solo travel offers freedom, self-discovery, and the chance to explore the world 
 - [Reddit – r/solotravel](https://www.reddit.com/r/solotravel/) – Discussions, advice, and stories from solo travelers.
 - [Facebook – Women Who Travel](https://www.facebook.com/groups/womenwhotravel/) – Group for female travelers (not exclusively solo, but supportive).
 - [Travel Bloggers Network](https://www.travelbloggers.net) – Connect with fellow travel bloggers, many of whom travel solo.
+- [Solo Travel Society](https://solotravelsociety.com/) – Independent community exploring the personal and emotional sides of solo travel through essays, letters, and themes.
 
 ## Solo Travel Safety
 
@@ -98,11 +100,13 @@ Solo travel offers freedom, self-discovery, and the chance to explore the world 
 - [Nomad List](https://nomadlist.com/) – Best cities for remote work.
 - [Remote Year](https://www.remoteyear.com/) – Travel programs for remote workers.
 - [Digital Nomads Network](https://www.digitalnomadsnetwork.org/) – Resources and community for solo travelers working remotely.
+- [Digital Nomads Blog](https://www.digitalnomads.blog/) – Guides, resources, and insights for location-independent and solo remote workers.
 
 ## Solo Travel Inspiration
 
 - [Brandon’s Curated Shortlist of Trips for Solo Travelers](https://www.solotraveler.org/tag/shortlist-trips-solo-travelers/) – Monthly list of no/low single supplement trips.
 - [Instagram – #solotravel](https://www.instagram.com/explore/tags/solotravel/) – Visual inspiration from travelers around the world.
+- [Solo Traveler Trips](https://trips.solotraveler.org/) – Curated directory of tours and trips with low or zero single supplements for solo travelers.
 
 ## Related Awesome Lists
 
